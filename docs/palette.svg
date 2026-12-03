@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1036" height="742" viewBox="0 0 1036 742" font-family="Inter, Helvetica, Arial, sans-serif">
+<rect width="1036" height="742" rx="14" fill="#0f1012"/>
+<text x="20" y="72.0" fill="#9da0a8" font-size="13" dominant-baseline="middle">Terminal</text>
+<rect x="140" y="24" width="96" height="60" rx="8" fill="#191a1c" stroke="#2b2d30"/>
+<text x="140" y="100" fill="#bcbec4" font-size="11">background</text>
+<text x="140" y="114" fill="#6f737a" font-size="11" font-family="JetBrains Mono, Menlo, monospace">#191a1c</text>
+<rect x="252" y="24" width="96" height="60" rx="8" fill="#bcbec4" stroke="#2b2d30"/>
+<text x="252" y="100" fill="#bcbec4" font-size="11">foreground</text>
+<text x="252" y="114" fill="#6f737a" font-size="11" font-family="JetBrains Mono, Menlo, monospace">#bcbec4</text>
+<rect x="364" y="24" width="96" height="60" rx="8" fill="#373b39" stroke="#2b2d30"/>
+<text x="364" y="100" fill="#bcbec4" font-size="11">selection</text>
+<text x="364" y="114" fill="#6f737a" font-size="11" font-family="JetBrains Mono, Menlo, monospace">#373b39</text>
+<rect x="476" y="24" width="96" height="60" rx="8" fill="#ced0d6" stroke="#2b2d30"/>
+<text x="476" y="100" fill="#bcbec4" font-size="11">cursor</text>
+<text x="476" y="114" fill="#6f737a" font-size="11" font-family="JetBrains Mono, Menlo, monospace">#ced0d6</text>
+<text x="20" y="214.0" fill="#9da0a8" font-size="13" dominant-baseline="middle">ANSI 0–7</text>
+<rect x="140" y="166" width="96" height="60" rx="8" fill="#191a1c" stroke="#2b2d30"/>
+<text x="140" y="242" fill="#bcbec4" font-size="11">ansi0</text>
+<text x="140" y="256" fill="#6f737a" font-size="11" font-family="JetBrains Mono, Menlo, monospace">#191a1c</text>
+<rect x="252" y="166" width="96" height="60" rx="8" fill="#f75464" stroke="#2b2d30"/>
+<text x="252" y="242" fill="#bcbec4" font-size="11">ansi1</text>
+<text x="252" y="256" fill="#6f737a" font-size="11" font-family="JetBrains Mono, Menlo, monospace">#f75464</text>
+<rect x="364" y="166" width="96" height="60" rx="8" fill="#6aab73" stroke="#2b2d30"/>
+<text x="364" y="242" fill="#bcbec4" font-size="11">ansi2</text>
+<text x="364" y="256" fill="#6f737a" font-size="11" font-family="JetBrains Mono, Menlo, monospace">#6aab73</text>
+<rect x="476" y="166" width="96" height="60" rx="8" fill="#e0bb65" stroke="#2b2d30"/>
+<text x="476" y="242" fill="#bcbec4" font-size="11">ansi3</text>
+<text x="476" y="256" fill="#6f737a" font-size="11" font-family="JetBrains Mono, Menlo, monospace">#e0bb65</text>
+<rect x="588" y="166" width="96" height="60" rx="8" fill="#56a8f5" stroke="#2b2d30"/>
+<text x="588" y="242" fill="#bcbec4" font-size="11">ansi4</text>
+<text x="588" y="256" fill="#6f737a" font-size="11" font-family="JetBrains Mono, Menlo, monospace">#56a8f5</text>
+<rect x="700" y="166" width="96" height="60" rx="8" fill="#c77dbb" stroke="#2b2d30"/>
+<text x="700" y="242" fill="#bcbec4" font-size="11">ansi5</text>
+<text x="700" y="256" fill="#6f737a" font-size="11" font-family="JetBrains Mono, Menlo, monospace">#c77dbb</text>
+<rect x="812" y="166" width="96" height="60" rx="8" fill="#2aacb8" stroke="#2b2d30"/>
+<text x="812" y="242" fill="#bcbec4" font-size="11">ansi6</text>
+<text x="812" y="256" fill="#6f737a" font-size="11" font-family="JetBrains Mono, Menlo, monospace">#2aacb8</text>
+<rect x="924" y="166" width="96" height="60" rx="8" fill="#bcbec4" stroke="#2b2d30"/>
+<text x="924" y="242" fill="#bcbec4" font-size="11">ansi7</text>
+<text x="924" y="256" fill="#6f737a" font-size="11" font-family="JetBrains Mono, Menlo, monospace">#bcbec4</text>
+<text x="20" y="356.0" fill="#9da0a8" font-size="13" dominant-baseline="middle">ANSI 8–15</text>
+<rect x="140" y="308" width="96" height="60" rx="8" fill="#6f737a" stroke="#2b2d30"/>
+<text x="140" y="384" fill="#bcbec4" font-size="11">ansi8</text>
+<text x="140" y="398" fill="#6f737a" font-size="11" font-family="JetBrains Mono, Menlo, monospace">#6f737a</text>
+<rect x="252" y="308" width="96" height="60" rx="8" fill="#fa6675" stroke="#2b2d30"/>
+<text x="252" y="384" fill="#bcbec4" font-size="11">ansi9</text>
+<text x="252" y="398" fill="#6f737a" font-size="11" font-family="JetBrains Mono, Menlo, monospace">#fa6675</text>
+<rect x="364" y="308" width="96" height="60" rx="8" fill="#73bd79" stroke="#2b2d30"/>
+<text x="364" y="384" fill="#bcbec4" font-size="11">ansi10</text>
+<text x="364" y="398" fill="#6f737a" font-size="11" font-family="JetBrains Mono, Menlo, monospace">#73bd79</text>
+<rect x="476" y="308" width="96" height="60" rx="8" fill="#f2c55c" stroke="#2b2d30"/>
+<text x="476" y="384" fill="#bcbec4" font-size="11">ansi11</text>
+<text x="476" y="398" fill="#6f737a" font-size="11" font-family="JetBrains Mono, Menlo, monospace">#f2c55c</text>
+<rect x="588" y="308" width="96" height="60" rx="8" fill="#70aeff" stroke="#2b2d30"/>
+<text x="588" y="384" fill="#bcbec4" font-size="11">ansi12</text>
+<text x="588" y="398" fill="#6f737a" font-size="11" font-family="JetBrains Mono, Menlo, monospace">#70aeff</text>
+<rect x="700" y="308" width="96" height="60" rx="8" fill="#cf84cf" stroke="#2b2d30"/>
+<text x="700" y="384" fill="#bcbec4" font-size="11">ansi13</text>
+<text x="700" y="398" fill="#6f737a" font-size="11" font-family="JetBrains Mono, Menlo, monospace">#cf84cf</text>
+<rect x="812" y="308" width="96" height="60" rx="8" fill="#42c3d4" stroke="#2b2d30"/>
+<text x="812" y="384" fill="#bcbec4" font-size="11">ansi14</text>
+<text x="812" y="398" fill="#6f737a" font-size="11" font-family="JetBrains Mono, Menlo, monospace">#42c3d4</text>
+<rect x="924" y="308" width="96" height="60" rx="8" fill="#ced0d6" stroke="#2b2d30"/>
+<text x="924" y="384" fill="#bcbec4" font-size="11">ansi15</text>
+<text x="924" y="398" fill="#6f737a" font-size="11" font-family="JetBrains Mono, Menlo, monospace">#ced0d6</text>
+<text x="20" y="498.0" fill="#9da0a8" font-size="13" dominant-baseline="middle">Panels</text>
+<rect x="140" y="450" width="96" height="60" rx="8" fill="#0f1012" stroke="#2b2d30"/>
+<text x="140" y="526" fill="#bcbec4" font-size="11">canvas</text>
+<text x="140" y="540" fill="#6f737a" font-size="11" font-family="JetBrains Mono, Menlo, monospace">#0f1012</text>
+<rect x="252" y="450" width="96" height="60" rx="8" fill="#0f1012" stroke="#2b2d30"/>
+<text x="252" y="526" fill="#bcbec4" font-size="11">chrome</text>
+<text x="252" y="540" fill="#6f737a" font-size="11" font-family="JetBrains Mono, Menlo, monospace">#0f1012</text>
+<rect x="364" y="450" width="96" height="60" rx="8" fill="#191a1c" stroke="#2b2d30"/>
+<text x="364" y="526" fill="#bcbec4" font-size="11">surface</text>
+<text x="364" y="540" fill="#6f737a" font-size="11" font-family="JetBrains Mono, Menlo, monospace">#191a1c</text>
+<rect x="476" y="450" width="96" height="60" rx="8" fill="#27282b" stroke="#2b2d30"/>
+<text x="476" y="526" fill="#bcbec4" font-size="11">popover</text>
+<text x="476" y="540" fill="#6f737a" font-size="11" font-family="JetBrains Mono, Menlo, monospace">#27282b</text>
+<rect x="588" y="450" width="96" height="60" rx="8" fill="#2b2d30" stroke="#2b2d30"/>
+<text x="588" y="526" fill="#bcbec4" font-size="11">raised</text>
+<text x="588" y="540" fill="#6f737a" font-size="11" font-family="JetBrains Mono, Menlo, monospace">#2b2d30</text>
+<rect x="700" y="450" width="96" height="60" rx="8" fill="#2a4371" stroke="#2b2d30"/>
+<text x="700" y="526" fill="#bcbec4" font-size="11">selected</text>
+<text x="700" y="540" fill="#6f737a" font-size="11" font-family="JetBrains Mono, Menlo, monospace">#2a4371</text>
+<rect x="812" y="450" width="96" height="60" rx="8" fill="#2b2d30" stroke="#2b2d30"/>
+<text x="812" y="526" fill="#bcbec4" font-size="11">border</text>
+<text x="812" y="540" fill="#6f737a" font-size="11" font-family="JetBrains Mono, Menlo, monospace">#2b2d30</text>
+<rect x="924" y="450" width="96" height="60" rx="8" fill="#43454a" stroke="#2b2d30"/>
+<text x="924" y="526" fill="#bcbec4" font-size="11">input</text>
+<text x="924" y="540" fill="#6f737a" font-size="11" font-family="JetBrains Mono, Menlo, monospace">#43454a</text>
+<text x="20" y="640.0" fill="#9da0a8" font-size="13" dominant-baseline="middle">Text &amp; accent</text>
+<rect x="140" y="592" width="96" height="60" rx="8" fill="#bcbec4" stroke="#2b2d30"/>
+<text x="140" y="668" fill="#bcbec4" font-size="11">foreground</text>
+<text x="140" y="682" fill="#6f737a" font-size="11" font-family="JetBrains Mono, Menlo, monospace">#bcbec4</text>
+<rect x="252" y="592" width="96" height="60" rx="8" fill="#9da0a8" stroke="#2b2d30"/>
+<text x="252" y="668" fill="#bcbec4" font-size="11">muted</text>
+<text x="252" y="682" fill="#6f737a" font-size="11" font-family="JetBrains Mono, Menlo, monospace">#9da0a8</text>
+<rect x="364" y="592" width="96" height="60" rx="8" fill="#6f737a" stroke="#2b2d30"/>
+<text x="364" y="668" fill="#bcbec4" font-size="11">dim</text>
+<text x="364" y="682" fill="#6f737a" font-size="11" font-family="JetBrains Mono, Menlo, monospace">#6f737a</text>
+<rect x="476" y="592" width="96" height="60" rx="8" fill="#548af7" stroke="#2b2d30"/>
+<text x="476" y="668" fill="#bcbec4" font-size="11">accent</text>
+<text x="476" y="682" fill="#6f737a" font-size="11" font-family="JetBrains Mono, Menlo, monospace">#548af7</text>
+<rect x="588" y="592" width="96" height="60" rx="8" fill="#548af7" stroke="#2b2d30"/>
+<text x="588" y="668" fill="#bcbec4" font-size="11">solid</text>
+<text x="588" y="682" fill="#6f737a" font-size="11" font-family="JetBrains Mono, Menlo, monospace">#548af7</text>
+<rect x="700" y="592" width="96" height="60" rx="8" fill="#548af7" stroke="#2b2d30"/>
+<text x="700" y="668" fill="#bcbec4" font-size="11">ring</text>
+<text x="700" y="682" fill="#6f737a" font-size="11" font-family="JetBrains Mono, Menlo, monospace">#548af7</text>
+<rect x="812" y="592" width="96" height="60" rx="8" fill="#6f737a" stroke="#2b2d30"/>
+<text x="812" y="668" fill="#bcbec4" font-size="11">idle</text>
+<text x="812" y="682" fill="#6f737a" font-size="11" font-family="JetBrains Mono, Menlo, monospace">#6f737a</text>
+</svg>
