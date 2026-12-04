@@ -26,9 +26,10 @@ If you use a non-default Herdr home (`HERDR_APP_HOME`), put the file in its `the
 - **Terminal** (background, text, selection, cursor, the 16 ANSI colours): the Islands Dark terminal palette, the
   same values as the `terminal.*` colours of the VS Code port below.
 - **Panels, text and accent** (`colors`): mapped from the VS Code port's workbench colours, for example `popover` from
-  `menu.background`, `border` from `sideBar.border`, `input` from `input.border`, `accent` from `button.background`.
-- **Two departures from the VS Code port**: the sidebar and bars (`chrome`) sit on a darker `#0f1012` frame, so panes
-  read as islands, and the selected row is blue (`#2a4371`) so it stands apart from hover.
+  `menu.background`, `border` from `sideBar.border`, `input` from `input.border`, `solid` and `ring` from `button.background`.
+- **Three departures from the VS Code port**: the sidebar and bars (`chrome`) sit on a darker `#0f1012` frame, so panes
+  read as islands; the selected row is blue (`#2a4371`) so it stands apart from hover; and `accent` is a quiet grey
+  (`#38393d`), so the focused pane's border is a soft line rather than a bright blue one.
 
 ## Credits
 
